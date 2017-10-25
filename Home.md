@@ -1,2 +1,3 @@
 Welcome to the angular-respondogrid wiki!
-<newpage>
+
+[A link](example.md)
