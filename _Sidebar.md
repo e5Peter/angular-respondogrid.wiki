@@ -1,2 +1,3 @@
-[API Documentation](API)
-[Example](example)
+* [API Documentation](API)
+** [Home](Home)
+* [Example](example)
